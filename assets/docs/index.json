@@ -1,0 +1,178 @@
+{
+  "generatedAt": "2026-12-02T17:41:34.047571",
+  "categories": [
+    {
+      "name": "总览",
+      "docs": [
+        {
+          "id": "d001",
+          "path": "assets/docs/d001.md",
+          "file": "车务Agent项目总览与路线图.md",
+          "category": "总览",
+          "title": "车务 Agent 项目总览与路线图（新手友好版）",
+          "summary": "项目定位 / 三端总体架构 / 消息协议 / 关键设计决策 / 技术选型 / 四个里程碑与任务分解 / 协作约定 / 风险清单",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "name": "AI",
+      "docs": [
+        {
+          "id": "d002",
+          "path": "assets/docs/d002.md",
+          "file": "AI初级工作上手知识体系.md",
+          "category": "AI",
+          "title": "AI 初级工作上手知识体系（新手友好版）",
+          "summary": "AI 初级工作全景 / 标注与清洗难在哪 / 数据集与标注类型 / 数据清洗实操（pandas、近似去重、脱敏）/ 标注规范与工具（Label Studio、doccano）/ 模型预标注 + 人工校准 / 质检（一致性 Kappa、金标、抽检）/ 评测集与坏例回流 / 知识库整理 / 从零到产出 SOP（Windows 与 macOS）/ 报错排查 / 速查表 / 学习路线",
+          "date": "2026-12-02"
+        },
+        {
+          "id": "d003",
+          "path": "assets/docs/d003.md",
+          "file": "Agent服务核心设计与实现知识体系.md",
+          "category": "AI",
+          "title": "Agent 服务核心设计与实现知识体系（新手友好版）",
+          "summary": "Agent 与 chatbot 的区别 / 核心循环与三道安全阀（while 循环本质）/ 工具系统（注册表 / 参数校验 / Tool Calls / 槽位填充 / MCP）/ LLM 抽象层（token / 采样参数 / 思维链 / 结构化输出）/ 记忆系统（短期/长期/工作记忆）/ FastAPI 服务化 / 响应速度优化 / 安全与防注入 / 设计模式（ReAct / 计划-执行 / 编排）/ 评估与观测 / 从零到跑通 SOP / 报错排查 / 速查与踩坑",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "name": "前端",
+      "docs": [
+        {
+          "id": "d004",
+          "path": "assets/docs/d004.md",
+          "file": "iOS灵光一闪技术方案新手实战.md",
+          "category": "前端",
+          "title": "iOS 灵光一闪技术方案（新手实战版）",
+          "summary": "渲染流畅度、并发异步、OC/Swift 混编、缓存解码、蓝牙实战、调试监控、键盘避让、架构解耦共 8 个场景 23 个实战方案。",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "d005",
+          "path": "assets/docs/d005.md",
+          "file": "iOS蓝牙设备连接与OTA固件升级知识体系.md",
+          "category": "前端",
+          "title": "iOS 蓝牙设备连接与 OTA 固件升级知识体系（新手友好版）",
+          "summary": "蓝牙（BLE）连接后的工程实践 / 断开与重连状态机 / 指数退避 / 多设备并发 / 与 CarPlay 共存 / OTA 固件升级全流程 / 与硬件配合的协议约定、吞吐量与拆帧 / Nordic DFU 库集成 / 升级后连不上的四层排查 / 最小可跑 DFU 升级 SOP / 排障与速查 / 兼容性清单",
+          "date": "2026-12-01"
+        },
+        {
+          "id": "d006",
+          "path": "assets/docs/d006.md",
+          "file": "Flutter环境搭建与真机运行知识体系.md",
+          "category": "前端",
+          "title": "Flutter 环境搭建与真机运行知识体系（新手友好版）",
+          "summary": "Flutter SDK 安装、国内镜像配置、环境变量、编辑器扩展与 SDK 的关系、版本通道、Android 工具链与真机调试、iOS 工具链与真机调试、模拟器、编译报错排查、热重载。",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "d007",
+          "path": "assets/docs/d007.md",
+          "file": "iOS应用沙箱与跨App数据共享知识体系.md",
+          "category": "前端",
+          "title": "iOS 应用沙箱与跨 App 数据共享知识体系（新手友好版）",
+          "summary": "iOS 应用沙箱是什么、App 之间拿数据的全部通道、App Group 怎么配怎么写、粘贴板和文件选择器怎么用、出问题怎么查",
+          "date": "2026-11-30"
+        },
+        {
+          "id": "d008",
+          "path": "assets/docs/d008.md",
+          "file": "iOS项目从0到1知识体系.md",
+          "category": "前端",
+          "title": "iOS项目从0到1知识体系（汽车问诊+聊天+商城·新手友好版）",
+          "summary": "入职后的行动顺序与跨部门分工（已有资质盘点/谁做什么/怎么沟通）、技术选型（OC vs Swift、UIKit vs SwiftUI、Flutter vs RN vs 双原生）、需求排期方法、国内上架合规（ICP 备案/App 备案/软著/IAP 规则）、支付方案、技术组件选型（AI 聊天框架/CI-CD/埋点/日志/一键登录）、工程基建与团队配置、常见坑排查、全景 SOP。",
+          "date": "2026-11-29"
+        },
+        {
+          "id": "d009",
+          "path": "assets/docs/d009.md",
+          "file": "Flutter聊天窗口与Agent接入知识体系.md",
+          "category": "前端",
+          "title": "Flutter 聊天窗口与 Agent 接入知识体系（新手友好版）",
+          "summary": "聊天窗口为什么特殊 / 消息协议（前端视角）/ WebSocket 接入与断线重连 / 流式渲染 / 三种卡片 Widget / 下单确认交互 / 状态管理选型 / 从零搭建 SOP / 报错排查 / 速查与踩坑",
+          "date": "2026-11-27"
+        },
+        {
+          "id": "d010",
+          "path": "assets/docs/d010.md",
+          "file": "iOS内存与性能调优知识体系.md",
+          "category": "前端",
+          "title": "iOS 内存与性能调优知识体系（新手友好版）",
+          "summary": "内存与性能的典型业务场景、内存布局、ARC、strong/weak/unowned、循环引用、autoreleasepool、值类型与写时复制、内存压力、Memory Graph / Allocations / Leaks / Zombies、性能指标、Instruments 模板、启动优化、卡顿优化、内存优化、CPU/耗电、包体积、性能回归测试、从零实操 SOP、报错排查与优化优先级。",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "d011",
+          "path": "assets/docs/d011.md",
+          "file": "iOS开发语言与运行时知识体系.md",
+          "category": "前端",
+          "title": "iOS 开发语言与运行时知识体系（新手友好版）",
+          "summary": "Objective-C / Swift / C++ 的选型与性能取舍、Objective-C++（.mm）混编、纯 C 与其他语言（JavaScript、Dart、C#、Rust 等）的接入边界、Objective-C Runtime（isa、objc_msgSend、方法缓存、消息转发三道防线、Method Swizzling、KVO、关联对象）、Swift 派发机制、Swift 6 并发、Swift 与 UI 框架（UIKit/SwiftUI）的协作机制、从零实操 SOP、报错排查与速查表。",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "d012",
+          "path": "assets/docs/d012.md",
+          "file": "iOS游戏工程与出包知识体系.md",
+          "category": "前端",
+          "title": "iOS 游戏工程与出包知识体系（新手友好版）",
+          "summary": "游戏在 iOS 上如何运行、主流引擎与开发语言、从引擎到 ipa 的完整编译链路、Unity / Unreal / Cocos Creator / Godot 的导出差异、从零到真机的实操 SOP、导出后高频事故排查、包体/启动/内存/GPU 专项、渠道包重签与多渠道工程化、换 Team、加固、内购与版号、IL2CPP 与 dSYM、研发/发行业务链路与知识映射、岗位与面试视角。",
+          "date": "2026-11-21"
+        },
+        {
+          "id": "d013",
+          "path": "assets/docs/d013.md",
+          "file": "iOS与RN桥接知识体系.md",
+          "category": "前端",
+          "title": "iOS 与 RN 桥接知识体系（新手友好版）",
+          "summary": "RN 与 iOS 原生如何共存、两套架构的来龙去脉、桥接代码怎么写（OC + Swift）、数据过桥规则、工程集成、业界工程组织模式（单仓/三仓/容器化）、原生 SDK 封装实战、版本升级、版本适配专题（RN 0.75 + iOS 15）、报错排查、全景 SOP、面试视角。",
+          "date": "2026-11-20"
+        },
+        {
+          "id": "d014",
+          "path": "assets/docs/d014.md",
+          "file": "iOS数字车钥匙与蓝牙远程唤醒知识体系.md",
+          "category": "前端",
+          "title": "iOS数字车钥匙与蓝牙远程唤醒知识体系",
+          "summary": "iOS 做车钥匙的三条路线 / CCC 与 Apple Wallet CarKey / NFC·UWB·BLE 三通道分工 / BLE 广播与后台唤醒 / CoreBluetooth 状态恢复 / TN3115 重启规则 / 最小可跑 Demo / 排障与速查",
+          "date": "2026-11-20"
+        },
+        {
+          "id": "d015",
+          "path": "assets/docs/d015.md",
+          "file": "iOS签名与出包知识体系.md",
+          "category": "前端",
+          "title": "iOS 签名与出包知识体系（新手友好版）",
+          "summary": "Mach-O、证书（Certificate）、代码签名（Code Signing）、描述文件（Provisioning Profile）、ipa 包（iOS App Store Package）、出包实战三条路（Xcode 手动 / Jenkins / 蒲公英）、发版流水线事故排查、上传前高频清单（含隐私清单）、从零到上架全景 SOP（账号 / 建档 / 元数据 / 内购 / 备案 / 审核 / 发布）、业务与面试视角。文末附实操入口地图（Xcode / Apple Developer 网站操作位置）。",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "name": "后端",
+      "docs": [
+        {
+          "id": "d016",
+          "path": "assets/docs/d016.md",
+          "file": "Python后端开发知识体系.md",
+          "category": "后端",
+          "title": "Python后端开发知识体系（面向 Agent 服务·新手友好版）",
+          "summary": "Python 环境与工具链、框架选型（为什么 Agent 服务用 FastAPI，Flask/Django 带过）、FastAPI 实战线、Agent 服务怎么跑起来（循环/工具/流式）、接入 App 聊天页（WebSocket、消息协议与数据接口路径选型）、查看 Agent 思考过程并调整业务流程、部署、报错排查、全景 SOP。",
+          "date": "2026-11-29"
+        },
+        {
+          "id": "d017",
+          "path": "assets/docs/d017.md",
+          "file": "业务API工具化对接知识体系.md",
+          "category": "后端",
+          "title": "业务 API 工具化对接知识体系（新手友好版）",
+          "summary": "业务 API 与 Agent 工具的关系 / OBD、知识库、商城三个域的最小接口契约 / 工具封装五条约定 / 鉴权透传与数据隔离 / 知识库精确匹配 + RAG 双通道 / 商城下单安全 / 接入 SOP / 报错排查 / 速查与踩坑",
+          "date": "2026-11-27"
+        }
+      ]
+    }
+  ]
+}

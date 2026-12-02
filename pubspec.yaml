@@ -35,10 +35,18 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  flutter_markdown_plus: ^1.0.12
+  url_launcher: ^6.3.3
+
+  # 把 Markdown 源码解析成“块”的树，flutter_markdown_plus 内部用的也是它。
+  markdown: ^7.3.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+
+  # 只有同步脚本 tool/sync_docs.dart 用它拼路径。
+  path: ^1.9.1
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
@@ -57,6 +65,11 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  # 技术文档快照：由 `dart run tool/sync_docs.dart` 从文档仓库同步生成，
+  # 包含 index.json（索引）和若干 dXXX.md（正文）。
+  assets:
+    - assets/docs/
 
   # To add assets to your application, add an assets section, like this:
   # assets:
